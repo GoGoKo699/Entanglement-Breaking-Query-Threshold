@@ -7,14 +7,14 @@ An entanglement-breaking (EB) channel produces a separable joint state when appl
 For each hypothesis $`h\in\{0,1\}`$, the realized channel is
 
 ```math
-\mathcal C_{h,U,V}=\operatorname{Ad}_{V}\circ\mathcal C_h\circ\operatorname{Ad}_{U^{\mathsf T}},
-\qquad \operatorname{Ad}_W(X)=WXW^\dagger .
+\mathcal C_{h,U,V}=\mathrm{Ad}_{V}\circ\mathcal C_h\circ\mathrm{Ad}_{U^{\mathsf T}},
+\qquad \mathrm{Ad}_W(X)=WXW^\dagger .
 ```
 
 The unitaries $`U,V\in\mathrm U(d)`$ are unknown and may be arbitrary. They hold fixed across every call in the decision experiment. The transpose convention implements local conjugation by $`U\otimes V`$ on the normalized Choi state
 
 ```math
-\rho_h=(\operatorname{id}\otimes\mathcal C_h)(|\Phi_d\rangle\langle\Phi_d|),
+\rho_h=(\mathrm{id}\otimes\mathcal C_h)(|\Phi_d\rangle\langle\Phi_d|),
 \qquad |\Phi_d\rangle=d^{-1/2}\sum_{i=1}^d |ii\rangle .
 ```
 

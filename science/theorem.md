@@ -14,7 +14,7 @@ c_1=r\sqrt a\quad\text{on }|00\rangle\langle11|,
 c_2=r\sqrt{1-a}\quad\text{on }|00\rangle\langle22|.
 ```
 
-For $`a\in[0,1]`$, the diagonal on $`\operatorname{span}\{|00\rangle,|11\rangle,|22\rangle\}`$ is scalar, and the off-diagonal part is a star of radius $`\sqrt{c_1^2+c_2^2}=r`$. Thus the spectrum is $`s-r,s,s+r`$ and six copies of $`q`$. The trace is one and the marginals are $`I_3/3`$. Partial transposition on the second site moves an edge between $`|00\rangle`$ and $`|ii\rangle`$ to an edge between $`|0i\rangle`$ and $`|i0\rangle`$. The partial-transpose spectrum is
+For $`a\in[0,1]`$, the diagonal on $`\mathrm{span}\{|00\rangle,|11\rangle,|22\rangle\}`$ is scalar, and the off-diagonal part is a star of radius $`\sqrt{c_1^2+c_2^2}=r`$. Thus the spectrum is $`s-r,s,s+r`$ and six copies of $`q`$. The trace is one and the marginals are $`I_3/3`$. Partial transposition on the second site moves an edge between $`|00\rangle`$ and $`|ii\rangle`$ to an edge between $`|0i\rangle`$ and $`|i0\rangle`$. The partial-transpose spectrum is
 
 ```math
 s,s,s,\ q,q,\ q\pm c_1,\ q\pm c_2.
@@ -55,7 +55,7 @@ For any permutation pair, expand the flags in the contraction. The $`A`$ permuta
 
 ```math
 n^{-m}\sum_j
-\operatorname{Tr}\!\left[
+\mathrm{Tr}\!\left[
 \tau(a_j)^{\otimes m}
 \big(P_{\sigma|O}^A\otimes P_{\pi|O}^B\big)
 \right].
@@ -72,7 +72,7 @@ For channels, local Choi conjugation by $`U\otimes V`$ corresponds to conjugatin
 Let $`\Gamma`$ denote partial transposition on the second site. For $`m=4j`$, the eigenvalues above give
 
 ```math
-\operatorname{Tr}[(\tau(a)^\Gamma)^m]
+\mathrm{Tr}[(\tau(a)^\Gamma)^m]
 =3s^m+6q^m+
 2\sum_{h=1}^{2j}\binom{m}{2h}q^{m-2h}r^{2h}
 \big[a^h+(1-a)^h\big].
@@ -82,12 +82,12 @@ This is a polynomial in $`t`$ of degree $`j`$ with leading coefficient $`4r^{4j}
 
 ```math
 \Delta_m
-=\operatorname{Tr}[(\rho_{1/2}^\Gamma)^m]
- -\operatorname{Tr}[(\rho_0^\Gamma)^m]
+=\mathrm{Tr}[(\rho_{1/2}^\Gamma)^m]
+ -\mathrm{Tr}[(\rho_0^\Gamma)^m]
 =4n^{1-4n}r^{4n}\left(\frac b{2R}\right)^n\gt 0.
 ```
 
-Prepare Choi copies with maximally entangled input and reference pairs. Let $`W=P_\gamma^A\otimes P_{\gamma^{-1}}^B`$ for an $`m`$-cycle $`\gamma`$. Its Hermitian part $`A=(W+W^\dagger)/2`$ has norm at most one and expectation $`\operatorname{Tr}[(\rho^\Gamma)^m]`$. Let $`a_{\rm mid}`$ be the midpoint of the two expectations. The effect $`I/2+(A-a_{\rm mid}I)/4`$ lies between zero and identity because $`\|A\|_\infty\leq 1`$ and $`|a_{\rm mid}|\leq 1`$. Assign this effect to the NPT hypothesis. The success probability on either hypothesis is $`1/2+\Delta_m/8`$, uniformly in the unknown frames. Across the full flagged family, the moments of orders $`4,8,\ldots,4n`$ are triangular in the power sums of $`t`$. Exact values determine their multiset and decide whether the largest node exceeds $`t_*`$.
+Prepare Choi copies with maximally entangled input and reference pairs. Let $`W=P_\gamma^A\otimes P_{\gamma^{-1}}^B`$ for an $`m`$-cycle $`\gamma`$. Its Hermitian part $`A=(W+W^\dagger)/2`$ has norm at most one and expectation $`\mathrm{Tr}[(\rho^\Gamma)^m]`$. Let $`a_{\rm mid}`$ be the midpoint of the two expectations. The effect $`I/2+(A-a_{\rm mid}I)/4`$ lies between zero and identity because $`\|A\|_\infty\leq 1`$ and $`|a_{\rm mid}|\leq 1`$. Assign this effect to the NPT hypothesis. The success probability on either hypothesis is $`1/2+\Delta_m/8`$, uniformly in the unknown frames. Across the full flagged family, the moments of orders $`4,8,\ldots,4n`$ are triangular in the power sums of $`t`$. Exact values determine their multiset and decide whether the largest node exceeds $`t_*`$.
 
 ## Exact distance to entanglement-breaking channels
 
