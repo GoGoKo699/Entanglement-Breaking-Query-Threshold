@@ -1,0 +1,18 @@
+# Entanglement-Breaking Query Threshold
+
+> A sharp first nonzero distinguishing order for black-box entanglement-breaking tests with fixed unknown input and output bases. One explicit pair of unital 3n-dimensional channels is indistinguishable by every ordinary adaptive tester below 4n queries. The NPT channel has a quantified half-diamond distance to the entanglement-breaking set.
+
+## Scientific reading routes
+
+- [Overview](README.md): start with the promise, the exact 4n order, and the difference between first signal and confidence.
+- [Operational model](science/model.md): channel uses, nuisance frames, normalized Choi convention, worst-case advantage, and distance promise.
+- [Theorem and proof](science/theorem.md): flagged qutrit channels, separable decomposition, Chebyshev moment matching, permutation invariants, adaptive tester lower bound, and matching first measurement.
+- [Distinguishing advantage](science/bias.md): first observable signal, bound over all testers at the threshold, and constant-confidence implications.
+- [Cycle family](science/cycle.md): independent flux construction, calibration models, and exact distance to entanglement breaking.
+- [Related work](references/RELATED_WORK.md): standard results used and comparisons with nearby invariant and channel criteria.
+
+## Study and verification
+
+- [Watrous bridge](learning/README.md): educational anchor, notation, and routes into the project proofs.
+- [30-milestone map](learning/MILESTONES.md): background and research milestones with dependencies.
+- [Verification](verification/README.md): finite calculation commands, expected outputs, and verification scope.
